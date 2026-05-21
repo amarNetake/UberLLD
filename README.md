@@ -1,6 +1,6 @@
 # Uber LLD - Plain Java Solution
 
-A concise Low Level Design for an Uber-like ride hailing system in plain Java, focused on clean OOP, extensibility, concurrency safety, and interview-codable structure.
+A concise Low Level Design for an Uber-like ride hailing system in plain Java, focused on clean OOP, extensibility, concurrency safety.
 
 ## Functional Requirements Covered
 
