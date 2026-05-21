@@ -1,0 +1,12 @@
+package managers;
+
+
+/**
+ * Manager because it coordinates allocation state and prevents multiple acceptances.
+ * Flow: find nearby eligible drivers, rank them, notify several drivers, and reserve the first valid accepter.
+ * Request locking is done inside RideRequest.tryAccept; driver locking is done inside DriverAvailabilityManager.
+ * Edge cases handled: no nearby drivers, driver accepts after another driver, driver went busy/offline before accepting.
+ */
+public class RideAssignmentManager {
+
+}

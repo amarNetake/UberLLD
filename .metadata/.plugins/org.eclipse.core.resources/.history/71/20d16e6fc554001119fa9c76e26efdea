@@ -1,0 +1,19 @@
+package entities;
+
+import java.util.Set;
+
+import enums.RideType;
+
+/**
+ * Driver is immutable for profile data: id, name, phone, and supported ride types.
+ * Mutable operational fields such as current location and availability are deliberately not stored here;
+ * DriverAvailabilityManager owns them because it handles locking, lifecycle, and race conditions.
+ */
+public class Driver {
+	private final String id;
+	private final String name;
+	private final String phone;
+	private final Set<RideType> supportedRideTypes;
+	
+	
+}

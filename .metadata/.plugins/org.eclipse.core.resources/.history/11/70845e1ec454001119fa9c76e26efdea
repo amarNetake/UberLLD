@@ -1,0 +1,9 @@
+package enums;
+
+public enum RideRequestStatus {
+	CREATED,
+	NOTIFYING_DRIVERS,
+	ACCEPTED,
+	CANCELLED,
+	EXPIRED
+}

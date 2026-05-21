@@ -1,0 +1,10 @@
+package notifications;
+
+public class ConsoleNotificationChannel implements NotificationChannel {
+
+	@Override
+	public void send(String userId, String message) {
+		System.out.println("Notification to [%s]: %s".formatted(userId, message));
+	}
+
+}

@@ -1,0 +1,14 @@
+package repositories;
+
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ConcurrentMap;
+
+import entities.Trip;
+
+/**
+ * TripRepository centralizes trip storage and history queries.
+ * History methods are kept here instead of services so services can stay orchestration-focused.
+ */
+public class TripRepository {
+	private final ConcurrentMap<String, Trip> trips = new ConcurrentHashMap<>();
+}
